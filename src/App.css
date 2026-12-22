@@ -1,0 +1,25 @@
+.movie-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-6px);
+  border-color: #f59e0b !important;
+  box-shadow: 0 14px 28px rgba(245, 158, 11, 0.18) !important;
+}
+
+.btn-crimson {
+  transition: background-color 0.2s ease;
+}
+
+.btn-crimson:hover {
+  background-color: #be123c !important;
+}
+
+.btn-gold {
+  transition: background-color 0.2s ease;
+}
+
+.btn-gold:hover {
+  background-color: #d97706 !important;
+}

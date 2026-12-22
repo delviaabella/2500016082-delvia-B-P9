@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-netflix-red: #e50914;
+  --color-deep-space: #000000;
+  --color-graphite: #161616;
+  --color-charcoal: #2d2d2d;
+  --color-slate: #5a5a5a;
+  --color-ash: #808080;
+  --color-silver: #b3b3b3;
+  --color-chalk-white: #ffffff;
+
+  --font-netflix-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Cinzel', serif;
+
+  --text-hero: 3.5rem;
+  --text-heading: 1.5rem;
+  --text-body: 1rem;
+  --text-caption: 0.875rem;
+}
+
+@utility bg-feature-card {
+  background: linear-gradient(149deg, #192247, #210e17);
+}
+
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: var(--font-netflix-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.05em;
+}
+
+/* Highlight teks saat diblok */
+::selection {
+  background-color: #e50914;
+  color: #ffffff;
+}
+
+/* Custom scrollbar tema gelap */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2d2d2d;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e50914;
+}
+
+/* Animasi muncul halus untuk halaman */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
